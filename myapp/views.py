@@ -3,6 +3,7 @@ from django.http import HttpResponse
 from myapp.models import *
 from django.forms.models import model_to_dict
 # Create your views here.
+# test
 
 def search_list(request):
     if'cname' in request.GET:
